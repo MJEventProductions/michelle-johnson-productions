@@ -95,7 +95,7 @@ export async function POST(request) {
 
   const libraryId = '843880';
   const videoId = '0da77839-2a28-4234-9af2-04205b0091c2';
-  const expires = Math.floor(Date.now() / 1000) + 120;
+  const expires = Math.floor(Date.now() / 1000) - 60;
 
   const token = createHash('sha256')
     .update(key + videoId + expires)
